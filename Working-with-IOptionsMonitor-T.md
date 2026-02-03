@@ -37,3 +37,7 @@ As soon as this configuration is updated in the database, your css values will b
 the changes.
 
 If you wanted too, you could change ThemeMonitor.CurrentValue to ThemeMonitor.Get("ThemeName") to have multiple configurations ready to go.
+
+Under the Hood:
+
+When you save a change via the UI, the library updates MongoDB and refreshes the internal cache. This automatically triggers the IOptionsMonitor.OnChange event, which tells our CSS component to re-render with the new colors.
