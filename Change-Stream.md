@@ -5,7 +5,7 @@ MongoDB has the ability to watch the database and send events on change.
 
 ## Installing
 
-when you add MongoOptions to your DI just add this line to the registration
+when you add MongoOptions to your DI just add this line to the registration, after your configuration Build()
 
 ```csharp
 .AddMongoWatch();
