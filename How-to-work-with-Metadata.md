@@ -1,5 +1,5 @@
 # Metadata #
-Metadata is very useful for multi tenant applications, but for MongoOptions it does take small amount of setup to work correctly, then everything is fluent and very perfectly with intellisense.
+Metadata is very useful for multi tenant applications, but for MongoOptions it does take small amount of setup to work correctly, then everything is fluent and works perfectly with intellisense.
 
 ## Setup ##
 In the same place you define your [MongoOption] you also can define your metadata, you can use a record, or class, and it only needs to implement `IMetadataOptions` interface
